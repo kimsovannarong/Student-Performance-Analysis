@@ -1,4 +1,4 @@
-# 🎓 Students Exam Scores Analysis & Insights
+# 🎓 Students Performance Analysis & Insights
 
 A basic Data Analytics project in Python that focus on cleans, explores, and visualizes a Kaggle dataset of 30,000+ student records to analyze how demographic factors, parental background, and student habits influence academic performance.
 
